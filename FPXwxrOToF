@@ -1,0 +1,10 @@
+```python
+import random
+
+teams = ['Team A', 'Team B', 'Team C', 'Team D', 'Team E']
+random.shuffle(teams)
+
+print("Randomized list of teams:")
+for team in teams:
+    print(team)
+```
